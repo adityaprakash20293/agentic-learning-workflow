@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A practical demonstration of AI-assisted technical learning design, learning context, content evaluation, and human oversight.">
+<title>Agentic Learning Design | Portfolio Project</title>
+<style>
+:root{--ink:#17243a;--muted:#617087;--navy:#10233f;--blue:#2f6fed;--pale:#edf3ff;--line:#dce4ef;--bg:#f7f9fc;--white:#fff;--green:#18794e}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+header{background:var(--navy);color:white;padding:22px max(24px,calc((100% - 1120px)/2));display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.brand{font-weight:750;letter-spacing:.02em}.nav{display:flex;gap:18px;flex-wrap:wrap}.nav a{color:#dce7f8;font-size:.9rem}
+.hero{background:linear-gradient(120deg,#10233f,#1d3e68);color:white;padding:78px 24px 72px}.hero-inner{max-width:1120px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:700;color:#a9c5f6}.hero h1{font-size:clamp(2.3rem,5vw,4rem);line-height:1.1;max-width:850px;margin:14px 0 18px}.hero p{font-size:1.12rem;color:#d9e5f5;max-width:760px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:11px 17px;border-radius:9px;font-weight:650;background:white;color:var(--navy)}.btn.secondary{background:transparent;border:1px solid #8ca6c8;color:white}
+main{max-width:1120px;margin:auto;padding:38px 24px 80px}.notice{background:#fff8e8;border:1px solid #f0d89c;color:#604a18;padding:16px 18px;border-radius:12px;margin-bottom:34px;font-size:.94rem}
+.section{padding:34px 0;border-bottom:1px solid var(--line)}.section:last-child{border:0}.section h2{font-size:1.8rem;line-height:1.2;margin:0 0 12px}.lead{color:var(--muted);max-width:820px;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 4px 16px rgba(23,36,58,.04)}.card h3{font-size:1.05rem;margin:0 0 8px}.card p{margin:0;color:var(--muted);font-size:.94rem}.number{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--pale);color:var(--blue);font-weight:800;margin-bottom:12px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:20px}.step{background:white;border:1px solid var(--line);border-radius:12px;padding:15px 12px;text-align:center;font-weight:650;font-size:.9rem}.step small{display:block;color:var(--muted);font-weight:400;margin-top:5px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:22px}.panel h3{margin:0 0 10px}.panel ul{padding-left:20px;margin:8px 0 0}.panel li{margin:7px 0}
+.pill{display:inline-block;border-radius:999px;background:#eaf6ef;color:var(--green);padding:4px 10px;font-size:.78rem;font-weight:700;margin-bottom:10px}
+.links{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.links a{display:block;background:white;border:1px solid var(--line);border-radius:10px;padding:13px 15px;font-weight:600}
+footer{background:#0d1b30;color:#c9d5e6;padding:28px 24px;text-align:center;font-size:.88rem}
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}}
+@media(max-width:520px){.grid,.links{grid-template-columns:1fr}.hero{padding:56px 22px}.nav{gap:11px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">LEARNING DESIGN SYSTEMS</div>
+  <nav class="nav" aria-label="Main navigation">
+    <a href="#overview">Overview</a><a href="#workflow">Workflow</a><a href="#artifacts">Artifacts</a><a href="#governance">Governance</a><a href="#repository">Repository</a>
+  </nav>
+</header>
+<section class="hero" id="overview">
+  <div class="hero-inner">
+    <div class="eyebrow">Portfolio project · Technical customer education</div>
+    <h1>AI-Assisted Technical Learning Development</h1>
+    <p>A documented approach to using AI with structured learning context, clear specifications, quality evaluations, and human approval to develop technical learning content.</p>
+    <div class="actions">
+      <a class="btn" href="#workflow">Explore the workflow</a>
+      <a class="btn secondary" href="https://github.com/adityaprakash20293/agentic-learning-workflow-portfolio">View source repository</a>
+    </div>
+  </div>
+</section>
+<main>
+  <div class="notice"><strong>Demonstration prototype:</strong> This project uses a fictional enterprise software product, FlowPilot. Scenario evidence, sample outputs, and evaluation records are illustrative. They are not production results, customer data, or measured learner outcomes. The repository distinguishes sample material from actual workflow execution.</div>
+
+  <section class="section">
+    <h2>Project purpose</h2>
+    <p class="lead">Show how an instructional designer can structure an AI-assisted workflow so that generated learning materials remain aligned to learner needs, approved source facts, and explicit quality standards.</p>
+    <div class="grid">
+      <article class="card"><div class="number">01</div><h3>Define the context</h3><p>Document learner personas, objectives, terminology, instructional standards, and source boundaries.</p></article>
+      <article class="card"><div class="number">02</div><h3>Guide the work</h3><p>Use task instructions and acceptance criteria to guide needs analysis, course outlining, and assessment drafting.</p></article>
+      <article class="card"><div class="number">03</div><h3>Evaluate and improve</h3><p>Check alignment, traceability, task authenticity, assessment quality, and identify where human review is required.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="workflow">
+    <h2>End-to-end workflow</h2>
+    <p class="lead">The workflow separates AI-assisted drafting from decisions that require instructional, product, or operational judgment.</p>
+    <div class="flow">
+      <div class="step">Evidence intake<small>Support signals and SME facts</small></div>
+      <div class="step">Needs analysis<small>Human confirms the gap</small></div>
+      <div class="step">Content drafting<small>Outline and assessment</small></div>
+      <div class="step">Quality evaluation<small>Rubric and test cases</small></div>
+      <div class="step">Human review<small>Validate and approve</small></div>
+    </div>
+  </section>
+
+  <section class="section" id="scenario">
+    <h2>Demonstration scenario: FlowPilot</h2>
+    <p class="lead">FlowPilot is a fictional workload automation product. In the sample scenario, new administrators need support gathering relevant information when a workflow run does not complete as expected.</p>
+    <div class="two">
+      <div class="panel"><span class="pill">Learning need</span><h3>From broad request to specific performance gap</h3><p>Instead of building a broad product course, the sample intervention focuses on locating run details, interpreting available evidence, selecting an approved next action, and preparing a useful escalation.</p></div>
+      <div class="panel"><span class="pill">Target behavior</span><h3>Evidence-based first response</h3><p>The administrator follows the approved diagnostic guide, records the relevant run information, and escalates with a clear summary when the issue is unresolved or outside their role.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="artifacts">
+    <h2>Project artifacts</h2>
+    <p class="lead">The source repository contains the context, specifications, sample learning outputs, evaluation framework, and human-review templates.</p>
+    <div class="links">
+      <a href="AGENT_INSTRUCTIONS.html">AI task instructions →</a>
+      <a href="context/learner-personas.html">Learner personas →</a>
+      <a href="context/learning-objectives.html">Learning objectives →</a>
+      <a href="context/instructional-design-standards.html">Instructional design standards →</a>
+      <a href="specifications/project-brief.html">Project brief and needs analysis →</a>
+      <a href="specifications/content-acceptance-criteria.html">Content acceptance criteria →</a>
+      <a href="outputs/course-outline.html">Sample course outline →</a>
+      <a href="outputs/assessment-draft.html">Sample assessment →</a>
+      <a href="evaluations/quality-rubric.html">Quality evaluation rubric →</a>
+      <a href="evaluations/test-cases.html">Evaluation test cases →</a>
+      <a href="evaluations/evaluation-results.html">Illustrative evaluation record →</a>
+      <a href="human-review/review-checklist.html">Human review checklist →</a>
+    </div>
+  </section>
+
+  <section class="section" id="governance">
+    <h2>Quality, governance, and limitations</h2>
+    <div class="two">
+      <div class="panel"><h3>AI-assisted responsibilities</h3><ul><li>Organize supplied evidence.</li><li>Draft learning objectives, outlines, and assessment items.</li><li>Check content against defined criteria.</li><li>Flag assumptions, gaps, and possible failures.</li></ul></div>
+      <div class="panel"><h3>Human responsibilities</h3><ul><li>Verify source evidence and product behavior.</li><li>Resolve SME questions and approve instructional decisions.</li><li>Validate assessment quality and accessibility.</li><li>Make the final release decision and evaluate real-world impact.</li></ul></div>
+    </div>
+    <p class="lead" style="margin-top:18px">AI-generated evaluations are screening aids, not release approvals. A real deployment would require SME validation, accessibility testing, learner piloting, and baseline/post-intervention measurement.</p>
+  </section>
+
+  <section class="section" id="repository">
+    <h2>Repository and version history</h2>
+    <p class="lead">The GitHub repository is the source of truth for context files, specifications, prompts, drafts, and documented revisions. In this ChatGPT-based workflow, files are supplied as context and saved back to GitHub by the project owner; the repository is not automatically synchronized with ChatGPT.</p>
+    <div class="actions"><a class="btn" href="https://github.com/adityaprakash20293/agentic-learning-workflow-portfolio">Open GitHub repository</a></div>
+  </section>
+</main>
+<footer>AI-Assisted Technical Learning Development · Demonstration prototype · Fictional FlowPilot scenario</footer>
+</body>
+</html>
